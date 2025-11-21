@@ -1,0 +1,29 @@
+.not-found-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+  color: #181818;
+}
+
+.not-found-page.dark {
+  background-color: #0f0f0f;
+  color: #f9f9f9;
+}
+
+.not-found-content {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.not-found-main {
+  text-align: center;
+}
+
+.not-found-img {
+  width: 350px;
+  margin-bottom: 20px;
+}

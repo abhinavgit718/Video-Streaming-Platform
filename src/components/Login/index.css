@@ -1,0 +1,49 @@
+.login-bg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f1f1f1;
+}
+.login-form {
+  background-color: #fff;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.login-logo {
+  width: 150px;
+  margin: 0 auto 20px auto;
+}
+.login-form label {
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: #475569;
+}
+.login-form input {
+  margin-bottom: 15px;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.login-btn {
+  background-color: #3b82f6;
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 8px;
+  text-align: center;
+}

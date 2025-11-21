@@ -1,0 +1,57 @@
+.video-card {
+  list-style: none;
+  margin: 15px;
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.video-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.video-thumbnail {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.video-info {
+  display: flex;
+  margin-top: 10px;
+}
+
+.channel-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.video-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.video-title {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 5px 0;
+}
+
+.video-channel,
+.video-stats {
+  font-size: 12px;
+  color: #606060;
+  margin: 0;
+}
+
+.video-card-dark {
+  background-color: transparent;
+  color: #f9f9f9;
+}
+
+.video-card-light {
+  background-color: transparent;
+  color: #181818;
+}
